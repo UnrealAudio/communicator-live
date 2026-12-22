@@ -6,7 +6,7 @@ Downloads for **Communicator Live**, the live speech-to-text communicator for st
 
 Get the latest macOS installer from the [Releases page](https://github.com/UnrealAudio/communicator-live/releases/latest).
 
-- macOS
+- Macs with Apple silicon (M1 or later), macOS 11 or later
 - Signed and notarized by Apple
 
 The free version transcribes 1 channel, up to 1,000 words a day.
