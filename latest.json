@@ -1,1 +1,1 @@
-{"version":"1.0.1","minimum":"1.0.0","url":"https://github.com/UnrealAudio/communicator-live/releases/latest","notes":"A small security update."}
+{"version":"1.0.2","minimum":"1.0.0","url":"https://github.com/UnrealAudio/communicator-live/releases/download/v1.0.2/Communicator-Live.pkg","notes":"Updates now download inside the app.","download":"https://github.com/UnrealAudio/communicator-live/releases/download/v1.0.2/Communicator-Live.pkg","sha256":"52cff48174536ec1479cadc97acabf5315554534d436a25dd2d2a1c42ee9e661","bytes":57275800}
